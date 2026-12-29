@@ -29,7 +29,7 @@ rm -f ./*.tar.xz /tmp/temp.deb
 
 mkdir -p ./AppDir/bin
 cp -vr ./opt/Joplin/*                                    ./AppDir/bin
-cp -v  ./usr/share/applications/joplin.desktop           ./AppDir
+cp -v  ./usr/share/applications/appimagekit-joplin.desktop ./AppDir
 cp -v  ./usr/share/icons/hicolor/512x512/apps/joplin.png ./AppDir
 cp -v  ./usr/share/icons/hicolor/512x512/apps/joplin.png ./AppDir/.DirIcon
 
